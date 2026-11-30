@@ -35,6 +35,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/10.5281-zenodo.23904475/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23904475/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/10.5281-zenodo.23904475/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing/slides/) ([sources](books/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23904475/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing/films/) ([sources](books/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23904475/mathesis-materials.json).
