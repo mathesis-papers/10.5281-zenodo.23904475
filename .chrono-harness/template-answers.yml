@@ -77,7 +77,7 @@ native_check_keep_seconds: 0
 project_guide: ''
 publisher_workflow: Release
 release_plan: {}
-repository: "mathesis-papers/10.5281-zenodo.23904475"
+repository: "mathesis-papers/10.5281-zenodo.23904475-earliest-swapping-for-every-chain-length-kamin-et-al-2023-section-iv-d-1-eq"
 required_check: Check
 roadmap_actions_lock: false
 strict_host_adapters: {}
